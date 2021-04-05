@@ -32,7 +32,7 @@ When your device restarts, it will be operating as a Wifi access point, connect 
 
 * select your WiFi by clicking on it
 * enter your WiFi password
-* enter the GitHub directory - maccoylton/eps-homekit-motion-sensor
+* enter the GitHub directory - maccoylton/esp-homekit-motion-sensor
 * enter filename - main.bin.
 * click the join button
 
